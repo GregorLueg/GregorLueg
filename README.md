@@ -41,7 +41,7 @@ All MIT licensed. R binaries on [R-universe](https://gregorlueg.r-universe.dev/p
 </tr>
 <tr>
 <td><a href="https://github.com/GregorLueg/genewalkR">genewalkR</a></td>
-<td></td>
+<td><a href="https://gregorlueg.github.io/node2vec-rs/">node2vec-rs</a></td>
 <td><a href="https://github.com/GregorLueg/node2vec-rs">node2vec-rs</a></td>
 <td>node2vec and metapath2vec, plus GeneWalk, GeneDrift and other graph methods.</td>
 </tr>
@@ -53,7 +53,7 @@ All MIT licensed. R binaries on [R-universe](https://gregorlueg.r-universe.dev/p
 </tr>
 <tr>
 <td></td>
-<td></td>
+<td><a href="https://gregorlueg.github.io/edge-rs/">edge-rs</a></td>
 <td><a href="https://github.com/GregorLueg/edge-rs">edge-rs</a></td>
 <td>edgeR, limma-voom and NEBULA in Rust. NEBULA on the GPU.</td>
 </tr>
