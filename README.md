@@ -19,7 +19,7 @@ All MIT licensed. R binaries on [R-universe](https://gregorlueg.r-universe.dev/p
 <td><a href="https://github.com/GregorLueg/bixverse">bixverse</a><br><a href="https://github.com/GregorLueg/bixverse.plots">bixverse.plots</a><br><a href="https://github.com/GregorLueg/bixverse.gpu">bixverse.gpu</a></td>
 <td><a href="https://gregorlueg.github.io/bixverse-rs/">bixverse</a><br><a href="https://github.com/GregorLueg/scbix">scbix</a></td>
 <td><a href="https://github.com/GregorLueg/bixverse-rs">bixverse-rs</a></td>
-<td>The kitchen sink. Enrichment, co-expression modules, bulk DGE, ontologies, graph diffusion and a single cell suite (RNA, ATAC, multiome, trajectories, ligand receptor) that streams a million cells on a laptop. Plots live in <code>bixverse.plots</code>. The Python package ports about 70% of it, single cell included; <code>scbix</code> brings the in-memory bits to AnnData. SIMD not enough? <code>bixverse.gpu</code> runs kNN, PCA, Harmony, SCENIC, SEACells, Scrublet, NMF, UMAP, tSNE and PHATE on any GPU via wgpu, or MLX on Apple Silicon.</td>
+<td>The kitchen sink. Enrichment, co-expression modules, bulk DGE, ontologies, graph diffusion and a single cell suite (RNA, ATAC, multiome, trajectories, ligand receptor) that streams a million cells on a laptop. Plots live in <code>bixverse.plots</code>. The Python package ports about 70% of it, i.e., the single cell part; <code>scbix</code> (WIP) brings the in-memory bits to AnnData. SIMD not enough? <code>bixverse.gpu</code> runs kNN, PCA, Harmony, SCENIC, SEACells, Scrublet, NMF, UMAP, tSNE and PHATE on any GPU via wgpu, or MLX on Apple Silicon.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/GregorLueg/annsearchR">annsearchR</a></td>
